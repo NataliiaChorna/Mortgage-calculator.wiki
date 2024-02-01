@@ -7,11 +7,16 @@ The mortgage calculator is designed to calculate the mortgage payment depending 
 The mortgage consists of 2 parts: input data and results. For receiving the result you should input your data in the first part:
 
 ## Input data
-| col1 | col2 | col3 |
---- | --- | ---
-| col1 text | col2 text | col3 text |
-| col1 text | col2 text | col3 text |
-| col1 text | col2 text | col3 text |
-| col1 text | col2 text | col3 text |
+| **Action** | **Screenshot** |
+--- | --- 
+| In the field “Mortgage debit” enter the amount of your Mortgage,<br>using the arrow “Up” and “Down” | col2 text | 
+| col1 text | col2 text | 
+| col1 text | col2 text | 
+| col1 text | col2 text |
+| col1 text | col2 text | 
+| col1 text | col2 text | 
+| col1 text | col2 text | 
+| col1 text | col2 text | 
+ 
 
 ## Result  

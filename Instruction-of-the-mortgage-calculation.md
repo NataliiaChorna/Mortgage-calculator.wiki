@@ -1,5 +1,5 @@
-# Resume
-## Resume
-### Resume
-#### Resume
-##### Resume
+# Content
+## Purpose of the mortgage calculator
+## How it works
+## Input data
+## Result  
